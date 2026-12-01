@@ -1,0 +1,16 @@
+model_code,manufacturer,model_name,category,engine_type,engine_manufacturer,typical_seats,max_takeoff_weight_kg
+MDL-001,AeroVanguard,AV-320N,Narrow-body Commercial,Turbofan,Pratt & AeroTech PW1100G-Sim,180,79000
+MDL-002,AeroVanguard,AV-321X,Narrow-body Commercial,Turbofan,CFM-Sim LEAP-1A,220,97000
+MDL-003,AeroVanguard,AV-350W,Wide-body Commercial,Turbofan,Rolls-Sim Trent XWB,325,280000
+MDL-004,Skyline Aerospace,SK-738,Narrow-body Commercial,Turbofan,CFM-Sim 56-7B,189,79015
+MDL-005,Skyline Aerospace,SK-789,Wide-body Commercial,Turbofan,GE-Sim GEnx-1B,290,254000
+MDL-006,Skyline Aerospace,SK-773,Wide-body Commercial,Turbofan,GE-Sim GE90-115B,365,351500
+MDL-007,Horizon Regional,HR-190E,Regional Jet,Turbofan,GE-Sim CF34-10E,106,51800
+MDL-008,Horizon Regional,HR-175E,Regional Jet,Turbofan,GE-Sim CF34-8E,88,40370
+MDL-009,Nordic Turboprop,NT-400Q,Regional Turboprop,Turboprop,PW-Sim 150A,78,29574
+MDL-010,Nordic Turboprop,NT-726,Regional Turboprop,Turboprop,PW-Sim 127M,72,23000
+MDL-011,Stratos Business,SB-650,Business Jet,Turbofan,Rolls-Sim BR725,16,45178
+MDL-012,Stratos Business,SB-350,Business Jet,Turbofan,Honeywell-Sim HTF7350,10,18416
+MDL-013,Meridian Cargo,MC-763F,Freighter,Turbofan,GE-Sim CF6-80C2,0,186880
+MDL-014,Meridian Cargo,MC-748F,Heavy Freighter,Turbofan,GE-Sim GEnx-2B,0,447700
+MDL-015,Vertex Utility,VU-208,Utility Turboprop,Turboprop,PT6A-Sim 114A,14,3969

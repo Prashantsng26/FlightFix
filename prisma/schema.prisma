@@ -1,0 +1,644 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum RoleName {
+  SYSTEM_ADMIN
+  MRO_MANAGER
+  MAINTENANCE_SUPERVISOR
+  MAINTENANCE_TECHNICIAN
+  INVENTORY_MANAGER
+  PROCUREMENT_OFFICER
+}
+
+enum AircraftOperationalStatus {
+  OPERATIONAL
+  UNDER_MAINTENANCE
+  AOG
+  SCHEDULED_CHECK
+  STORAGE
+  ARCHIVED
+}
+
+enum MaintenanceType {
+  SCHEDULED
+  PREVENTIVE
+  CORRECTIVE
+  UNSCHEDULED
+  INSPECTION
+  COMPONENT_REPLACEMENT
+  REPAIR
+  OVERHAUL
+}
+
+enum MaintenanceStatus {
+  PLANNED
+  SCHEDULED
+  IN_PROGRESS
+  ON_HOLD
+  COMPLETED
+  CANCELLED
+}
+
+enum PriorityLevel {
+  LOW
+  MEDIUM
+  HIGH
+  CRITICAL
+}
+
+enum WorkOrderStatus {
+  OPEN
+  ASSIGNED
+  IN_PROGRESS
+  WAITING_PARTS
+  ON_HOLD
+  COMPLETED
+  CANCELLED
+}
+
+enum StockStatus {
+  IN_STOCK
+  LOW_STOCK
+  OUT_OF_STOCK
+  RESERVED
+  QUARANTINED
+  EXPIRED
+}
+
+enum ServiceabilityStatus {
+  SERVICEABLE
+  UNSERVICEABLE
+  QUARANTINED
+  EXPIRED
+}
+
+enum ApprovalStatus {
+  APPROVED
+  PENDING_INSPECTION
+  REJECTED
+}
+
+enum StockMovementType {
+  RECEIVE
+  ISSUE
+  RESERVE
+  RELEASE_RESERVATION
+  RETURN
+  ADJUSTMENT
+  QUARANTINE
+  EXPIRE
+}
+
+enum SupplierStatus {
+  ACTIVE
+  INACTIVE
+  UNDER_REVIEW
+  SUSPENDED
+}
+
+enum PurchaseOrderStatus {
+  DRAFT
+  PENDING_APPROVAL
+  APPROVED
+  ORDERED
+  PARTIALLY_RECEIVED
+  RECEIVED
+  CANCELLED
+}
+
+enum POApprovalStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum PaymentStatus {
+  UNPAID
+  PARTIAL
+  PAID
+  DISPUTED
+}
+
+enum EmploymentStatus {
+  ACTIVE
+  ON_LEAVE
+  TRAINING
+  INACTIVE
+}
+
+enum NotificationSeverity {
+  INFO
+  WARNING
+  CRITICAL
+}
+
+model Role {
+  id          String   @id @default(cuid())
+  name        RoleName @unique
+  displayName String
+  description String?
+  users       User[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model User {
+  id                    String             @id @default(cuid())
+  email                 String             @unique
+  name                  String
+  passwordHash          String
+  roleId                String
+  role                  Role               @relation(fields: [roleId], references: [id])
+  department            String?
+  phone                 String?
+  isActive              Boolean            @default(true)
+  lastLoginAt           DateTime?
+  createdAt             DateTime           @default(now())
+  updatedAt             DateTime           @updatedAt
+  technicianProfile     Technician?
+  supervisedMaintenance MaintenanceRecord[] @relation("MaintenanceSupervisor")
+  createdWorkOrders     WorkOrder[]        @relation("WorkOrderCreator")
+  supervisedWorkOrders  WorkOrder[]        @relation("WorkOrderSupervisor")
+  completedWorkOrders   WorkOrder[]        @relation("WorkOrderCompleter")
+  stockMovements        StockMovement[]
+  requestedPOs          PurchaseOrder[]    @relation("PORequester")
+  approvedPOs           PurchaseOrder[]    @relation("POApprover")
+  datasetImports        DatasetImport[]
+  notifications         Notification[]
+  auditLogs             AuditLog[]
+
+  @@index([roleId])
+  @@index([email])
+}
+
+model AircraftModel {
+  id                 String     @id @default(cuid())
+  manufacturer       String
+  modelName          String
+  category           String
+  engineType         String
+  engineManufacturer String
+  typicalSeats       Int?
+  maxTakeoffWeightKg Int?
+  aircraft           Aircraft[]
+  createdAt          DateTime   @default(now())
+  updatedAt          DateTime   @updatedAt
+
+  @@unique([manufacturer, modelName])
+}
+
+model Aircraft {
+  id                       String                    @id @default(cuid())
+  registrationNumber       String                    @unique
+  modelId                  String
+  model                    AircraftModel             @relation(fields: [modelId], references: [id])
+  serialNumber             String                    @unique
+  yearOfManufacture        Int
+  totalFlightHours         Decimal                   @default(0) @db.Decimal(10, 2)
+  totalFlightCycles        Int                       @default(0)
+  lastMaintenanceDate      DateTime?
+  nextScheduledMaintenance DateTime?
+  operationalStatus        AircraftOperationalStatus @default(OPERATIONAL)
+  remarks                  String?
+  isArchived               Boolean                   @default(false)
+  deletedAt                DateTime?
+  createdAt                DateTime                  @default(now())
+  updatedAt                DateTime                  @updatedAt
+  maintenanceRecords       MaintenanceRecord[]
+  workOrders               WorkOrder[]
+  defectReports            DefectReport[]
+
+  @@index([modelId])
+  @@index([operationalStatus])
+  @@index([nextScheduledMaintenance])
+}
+
+model Technician {
+  id                     String                  @id @default(cuid())
+  employeeCode           String                  @unique
+  userId                 String?                 @unique
+  user                   User?                   @relation(fields: [userId], references: [id])
+  name                   String
+  department             String
+  designation            String
+  skillCategory          String
+  qualificationDesc      String
+  trainingRecords        String?
+  email                  String
+  phone                  String
+  employmentStatus       EmploymentStatus        @default(ACTIVE)
+  createdAt              DateTime                @default(now())
+  updatedAt              DateTime                @updatedAt
+  maintenanceAssignments MaintenanceTechnician[]
+  primaryWorkOrders      WorkOrder[]             @relation("WorkOrderPrimaryTech")
+  workOrderAssignments   WorkOrderTechnician[]
+
+  @@index([department])
+  @@index([employmentStatus])
+}
+
+model MaintenanceRecord {
+  id                 String                  @id @default(cuid())
+  maintenanceCode    String                  @unique
+  aircraftId         String
+  aircraft           Aircraft                @relation(fields: [aircraftId], references: [id])
+  maintenanceType    MaintenanceType
+  description        String
+  priority           PriorityLevel           @default(MEDIUM)
+  scheduledStartDate DateTime
+  scheduledEndDate   DateTime
+  actualStartDate    DateTime?
+  actualEndDate      DateTime?
+  supervisorId       String?
+  supervisor         User?                   @relation("MaintenanceSupervisor", fields: [supervisorId], references: [id])
+  status             MaintenanceStatus       @default(PLANNED)
+  findings           String?
+  estimatedCost      Decimal                 @default(0) @db.Decimal(12, 2)
+  actualCost         Decimal                 @default(0) @db.Decimal(12, 2)
+  remarks            String?
+  isSimulatedData    Boolean                 @default(true)
+  createdAt          DateTime                @default(now())
+  updatedAt          DateTime                @updatedAt
+  technicians        MaintenanceTechnician[]
+  requiredParts      MaintenancePart[]
+  workOrders         WorkOrder[]
+
+  @@index([aircraftId])
+  @@index([status])
+  @@index([scheduledEndDate])
+}
+
+model MaintenanceTechnician {
+  id                  String            @id @default(cuid())
+  maintenanceRecordId String
+  maintenanceRecord   MaintenanceRecord @relation(fields: [maintenanceRecordId], references: [id], onDelete: Cascade)
+  technicianId        String
+  technician          Technician        @relation(fields: [technicianId], references: [id], onDelete: Cascade)
+  assignedAt          DateTime          @default(now())
+
+  @@unique([maintenanceRecordId, technicianId])
+}
+
+model MaintenancePart {
+  id                  String            @id @default(cuid())
+  maintenanceRecordId String
+  maintenanceRecord   MaintenanceRecord @relation(fields: [maintenanceRecordId], references: [id], onDelete: Cascade)
+  sparePartId         String
+  sparePart           SparePart         @relation(fields: [sparePartId], references: [id])
+  requiredQuantity    Int
+
+  @@unique([maintenanceRecordId, sparePartId])
+}
+
+model WorkOrder {
+  id                   String                @id @default(cuid())
+  workOrderNumber      String                @unique
+  aircraftId           String
+  aircraft             Aircraft              @relation(fields: [aircraftId], references: [id])
+  maintenanceRecordId  String?
+  maintenanceRecord    MaintenanceRecord?    @relation(fields: [maintenanceRecordId], references: [id])
+  title                String
+  description          String
+  workCategory         MaintenanceType       @default(CORRECTIVE)
+  priority             PriorityLevel         @default(MEDIUM)
+  assignedTechnicianId String?
+  assignedTechnician   Technician?           @relation("WorkOrderPrimaryTech", fields: [assignedTechnicianId], references: [id])
+  supervisorId         String?
+  supervisor           User?                 @relation("WorkOrderSupervisor", fields: [supervisorId], references: [id])
+  createdById          String?
+  createdBy            User?                 @relation("WorkOrderCreator", fields: [createdById], references: [id])
+  completedById        String?
+  completedBy          User?                 @relation("WorkOrderCompleter", fields: [completedById], references: [id])
+  creationDate         DateTime              @default(now())
+  dueDate              DateTime
+  startDate            DateTime?
+  completionDate       DateTime?
+  estimatedLaborHours  Decimal               @default(0) @db.Decimal(8, 2)
+  actualLaborHours     Decimal               @default(0) @db.Decimal(8, 2)
+  laborRatePerHour     Decimal               @default(95) @db.Decimal(10, 2)
+  laborCost            Decimal               @default(0) @db.Decimal(12, 2)
+  materialCost         Decimal               @default(0) @db.Decimal(12, 2)
+  totalCost            Decimal               @default(0) @db.Decimal(12, 2)
+  status               WorkOrderStatus       @default(OPEN)
+  findings             String?
+  completionNotes      String?
+  createdAt            DateTime              @default(now())
+  updatedAt            DateTime              @updatedAt
+  technicians          WorkOrderTechnician[]
+  parts                WorkOrderPart[]
+  stockMovements       StockMovement[]
+
+  @@index([aircraftId])
+  @@index([status])
+  @@index([dueDate])
+  @@index([assignedTechnicianId])
+}
+
+model WorkOrderTechnician {
+  id           String     @id @default(cuid())
+  workOrderId  String
+  workOrder    WorkOrder  @relation(fields: [workOrderId], references: [id], onDelete: Cascade)
+  technicianId String
+  technician   Technician @relation(fields: [technicianId], references: [id], onDelete: Cascade)
+  laborHours   Decimal    @default(0) @db.Decimal(8, 2)
+  assignedAt   DateTime   @default(now())
+
+  @@unique([workOrderId, technicianId])
+}
+
+model InventoryLocation {
+  id          String           @id @default(cuid())
+  code        String           @unique
+  name        String
+  warehouse   String
+  zone        String
+  description String?
+  spareParts  SparePart[]
+  batches     InventoryBatch[]
+  createdAt   DateTime         @default(now())
+  updatedAt   DateTime         @updatedAt
+}
+
+model Supplier {
+  id                  String           @id @default(cuid())
+  supplierCode        String           @unique
+  companyName         String
+  contactPerson       String
+  email               String
+  phone               String
+  address             String
+  country             String
+  category            String
+  averageDeliveryDays Int              @default(14)
+  paymentTerms        String           @default("Net 30")
+  status              SupplierStatus   @default(ACTIVE)
+  remarks             String?
+  createdAt           DateTime         @default(now())
+  updatedAt           DateTime         @updatedAt
+  primaryParts        SparePart[]
+  supplierParts       SupplierPart[]
+  batches             InventoryBatch[]
+  purchaseOrders      PurchaseOrder[]
+
+  @@index([status])
+  @@index([category])
+}
+
+model SparePart {
+  id                 String              @id @default(cuid())
+  partNumber         String              @unique
+  partName           String
+  description        String?
+  category           String
+  ataChapter         String?
+  manufacturer       String
+  unitOfMeasurement  String              @default("EA")
+  unitPrice          Decimal             @db.Decimal(12, 2)
+  currentQuantity    Int                 @default(0)
+  minimumStockLevel  Int                 @default(5)
+  reorderQuantity    Int                 @default(10)
+  safetyStock        Int                 @default(3)
+  averageDailyDemand Decimal             @default(0.25) @db.Decimal(8, 3)
+  leadTimeDays       Int                 @default(14)
+  orderingCost       Decimal             @default(50) @db.Decimal(10, 2)
+  holdingCostPerUnit Decimal             @default(12) @db.Decimal(10, 2)
+  locationId         String?
+  location           InventoryLocation?  @relation(fields: [locationId], references: [id])
+  primarySupplierId  String?
+  primarySupplier    Supplier?           @relation(fields: [primarySupplierId], references: [id])
+  condition          String              @default("NEW")
+  traceabilityRef    String?
+  stockStatus        StockStatus         @default(IN_STOCK)
+  createdAt          DateTime            @default(now())
+  updatedAt          DateTime            @updatedAt
+  batches            InventoryBatch[]
+  stockMovements     StockMovement[]
+  workOrderParts     WorkOrderPart[]
+  maintenanceParts   MaintenancePart[]
+  supplierParts      SupplierPart[]
+  purchaseOrderItems PurchaseOrderItem[]
+
+  @@index([category])
+  @@index([stockStatus])
+  @@index([ataChapter])
+}
+
+model SupplierPart {
+  id           String    @id @default(cuid())
+  supplierId   String
+  supplier     Supplier  @relation(fields: [supplierId], references: [id], onDelete: Cascade)
+  sparePartId  String
+  sparePart    SparePart @relation(fields: [sparePartId], references: [id], onDelete: Cascade)
+  supplierSku  String?
+  unitPrice    Decimal   @db.Decimal(12, 2)
+  leadTimeDays Int       @default(14)
+  isPreferred  Boolean   @default(false)
+
+  @@unique([supplierId, sparePartId])
+}
+
+model InventoryBatch {
+  id                   String               @id @default(cuid())
+  batchNumber          String               @unique
+  sparePartId          String
+  sparePart            SparePart            @relation(fields: [sparePartId], references: [id])
+  supplierId           String?
+  supplier             Supplier?            @relation(fields: [supplierId], references: [id])
+  locationId           String?
+  location             InventoryLocation?   @relation(fields: [locationId], references: [id])
+  serialNumber         String?
+  quantityReceived     Int
+  quantityAvailable    Int
+  quantityReserved     Int                  @default(0)
+  expiryDate           DateTime?
+  receivedDate         DateTime             @default(now())
+  traceabilityDocRef   String?
+  serviceabilityStatus ServiceabilityStatus @default(SERVICEABLE)
+  approvalStatus       ApprovalStatus       @default(APPROVED)
+  remarks              String?
+  createdAt            DateTime             @default(now())
+  updatedAt            DateTime             @updatedAt
+  stockMovements       StockMovement[]
+  workOrderParts       WorkOrderPart[]
+
+  @@index([sparePartId])
+  @@index([serviceabilityStatus])
+  @@index([approvalStatus])
+  @@index([expiryDate])
+}
+
+model StockMovement {
+  id               String            @id @default(cuid())
+  movementNumber   String            @unique
+  sparePartId      String
+  sparePart        SparePart         @relation(fields: [sparePartId], references: [id])
+  batchId          String?
+  batch            InventoryBatch?   @relation(fields: [batchId], references: [id])
+  workOrderId      String?
+  workOrder        WorkOrder?        @relation(fields: [workOrderId], references: [id])
+  purchaseOrderId  String?
+  purchaseOrder    PurchaseOrder?    @relation(fields: [purchaseOrderId], references: [id])
+  movementType     StockMovementType
+  quantity         Int
+  previousQuantity Int
+  newQuantity      Int
+  unitCost         Decimal           @default(0) @db.Decimal(12, 2)
+  referenceNumber  String?
+  reason           String?
+  performedById    String?
+  performedBy      User?             @relation(fields: [performedById], references: [id])
+  movementDate     DateTime          @default(now())
+
+  @@index([sparePartId])
+  @@index([movementType])
+  @@index([movementDate])
+}
+
+model WorkOrderPart {
+  id               String          @id @default(cuid())
+  workOrderId      String
+  workOrder        WorkOrder       @relation(fields: [workOrderId], references: [id], onDelete: Cascade)
+  sparePartId      String
+  sparePart        SparePart       @relation(fields: [sparePartId], references: [id])
+  batchId          String?
+  batch            InventoryBatch? @relation(fields: [batchId], references: [id])
+  requiredQuantity Int
+  issuedQuantity   Int             @default(0)
+  returnedQuantity Int             @default(0)
+  unitCost         Decimal         @default(0) @db.Decimal(12, 2)
+
+  @@unique([workOrderId, sparePartId])
+}
+
+model PurchaseOrder {
+  id                   String              @id @default(cuid())
+  poNumber             String              @unique
+  supplierId           String
+  supplier             Supplier            @relation(fields: [supplierId], references: [id])
+  requestedById        String?
+  requestedBy          User?               @relation("PORequester", fields: [requestedById], references: [id])
+  approvedById         String?
+  approvedBy           User?               @relation("POApprover", fields: [approvedById], references: [id])
+  orderDate            DateTime            @default(now())
+  expectedDeliveryDate DateTime
+  actualDeliveryDate   DateTime?
+  totalAmount          Decimal             @default(0) @db.Decimal(14, 2)
+  paymentStatus        PaymentStatus       @default(UNPAID)
+  approvalStatus       POApprovalStatus    @default(PENDING)
+  orderStatus          PurchaseOrderStatus @default(DRAFT)
+  notes                String?
+  createdAt            DateTime            @default(now())
+  updatedAt            DateTime            @updatedAt
+  items                PurchaseOrderItem[]
+  stockMovements       StockMovement[]
+
+  @@index([supplierId])
+  @@index([orderStatus])
+  @@index([approvalStatus])
+}
+
+model PurchaseOrderItem {
+  id               String        @id @default(cuid())
+  purchaseOrderId  String
+  purchaseOrder    PurchaseOrder @relation(fields: [purchaseOrderId], references: [id], onDelete: Cascade)
+  sparePartId      String
+  sparePart        SparePart     @relation(fields: [sparePartId], references: [id])
+  orderedQuantity  Int
+  receivedQuantity Int           @default(0)
+  unitPrice        Decimal       @db.Decimal(12, 2)
+  lineTotal        Decimal       @db.Decimal(14, 2)
+
+  @@unique([purchaseOrderId, sparePartId])
+}
+
+model DatasetImport {
+  id                  String         @id @default(cuid())
+  datasetName         String
+  publisher           String
+  sourceUrl           String
+  downloadDate        DateTime?
+  originalFilename    String
+  importTimestamp     DateTime       @default(now())
+  totalSourceRecords  Int
+  importedRecords     Int
+  rejectedRecords     Int
+  transformationNotes String?
+  importedById        String?
+  importedBy        User?          @relation(fields: [importedById], references: [id])
+  defectReports       DefectReport[]
+
+  @@index([datasetName])
+}
+
+model DefectReport {
+  id                   String         @id @default(cuid())
+  sourceDatasetId      String?
+  sourceDataset        DatasetImport? @relation(fields: [sourceDatasetId], references: [id], onDelete: SetNull)
+  externalReportId     String?
+  sourceSystem         String         @default("SYNTHETIC_DEMO")
+  reportDate           DateTime
+  reportYear           Int
+  aircraftMake         String
+  aircraftModel        String
+  aircraftCategory     String?
+  componentCategory    String
+  ataChapter           String?
+  defectCategory       String
+  defectClassification String
+  description          String
+  severity             PriorityLevel  @default(MEDIUM)
+  isConfirmedFailure   Boolean        @default(false)
+  isSynthetic          Boolean        @default(false)
+  aircraftId           String?
+  aircraft             Aircraft?      @relation(fields: [aircraftId], references: [id], onDelete: SetNull)
+  createdAt            DateTime       @default(now())
+
+  @@unique([sourceSystem, externalReportId])
+  @@index([reportYear])
+  @@index([aircraftModel])
+  @@index([componentCategory])
+  @@index([defectCategory])
+}
+
+model Notification {
+  id         String               @id @default(cuid())
+  userId     String?
+  user       User?                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  roleTarget RoleName?
+  type       String
+  severity   NotificationSeverity @default(INFO)
+  title      String
+  message    String
+  entityType String?
+  entityId   String?
+  isRead     Boolean              @default(false)
+  createdAt  DateTime             @default(now())
+
+  @@index([userId, isRead])
+  @@index([roleTarget, isRead])
+  @@index([createdAt])
+}
+
+model AuditLog {
+  id            String   @id @default(cuid())
+  userId        String?
+  user          User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  action        String
+  entityType    String
+  entityId      String
+  description   String
+  previousValue Json?
+  updatedValue  Json?
+  ipAddress     String?
+  createdAt     DateTime @default(now())
+
+  @@index([entityType, entityId])
+  @@index([userId])
+  @@index([createdAt])
+}

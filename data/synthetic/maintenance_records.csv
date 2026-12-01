@@ -1,0 +1,301 @@
+maintenance_code,registration_number,maintenance_type,description,priority,scheduled_start_date,scheduled_end_date,actual_start_date,actual_end_date,status,findings,estimated_cost,actual_cost
+MNT-2026-0001,FX-101,SCHEDULED,Scheduled check on FX-101 (AV-320N),LOW,2026-07-13,2026-07-24,2026-07-13,,IN_PROGRESS,,5990.09,0.0
+MNT-2026-0002,FX-102,PREVENTIVE,Preventive check on FX-102 (AV-321X),MEDIUM,2026-04-13,2026-04-25,2026-04-13,2026-04-25,COMPLETED,Normal wear observed; parts serviced per simulated task card.,11883.39,10930.12
+MNT-2026-0003,FX-103,CORRECTIVE,Corrective check on FX-103 (AV-350W),HIGH,2026-04-10,2026-04-16,2026-04-10,2026-04-16,COMPLETED,Normal wear observed; parts serviced per simulated task card.,25721.38,31724.37
+MNT-2026-0004,FX-104,UNSCHEDULED,Unscheduled check on FX-104 (SK-738),CRITICAL,2026-05-17,2026-05-24,2026-05-17,2026-05-24,COMPLETED,Normal wear observed; parts serviced per simulated task card.,28783.5,26611.92
+MNT-2026-0005,FX-105,INSPECTION,Inspection check on FX-105 (SK-789),LOW,2026-12-21,2026-12-28,,,SCHEDULED,,2478.62,0.0
+MNT-2026-0006,FX-106,COMPONENT_REPLACEMENT,Component Replacement check on FX-106 (SK-773),MEDIUM,2026-11-29,2026-12-03,,,SCHEDULED,,27138.5,0.0
+MNT-2026-0007,FX-107,REPAIR,Repair check on FX-107 (HR-190E),HIGH,2026-08-06,2026-08-07,2026-08-06,2026-08-07,COMPLETED,Normal wear observed; parts serviced per simulated task card.,32067.42,29896.9
+MNT-2026-0008,FX-108,OVERHAUL,Overhaul check on FX-108 (HR-175E),CRITICAL,2026-02-20,2026-03-02,2026-02-20,2026-03-02,COMPLETED,Normal wear observed; parts serviced per simulated task card.,5656.74,6781.25
+MNT-2026-0009,FX-109,SCHEDULED,Scheduled check on FX-109 (NT-400Q),LOW,2026-04-24,2026-04-30,2026-04-24,2026-04-30,COMPLETED,Normal wear observed; parts serviced per simulated task card.,15478.14,15989.23
+MNT-2026-0010,FX-110,PREVENTIVE,Preventive check on FX-110 (NT-726),MEDIUM,2026-06-02,2026-06-13,2026-06-02,2026-06-13,COMPLETED,Normal wear observed; parts serviced per simulated task card.,38983.48,41364.83
+MNT-2026-0011,FX-111,CORRECTIVE,Corrective check on FX-111 (SB-650),HIGH,2026-12-12,2026-12-18,,,SCHEDULED,,27975.31,0.0
+MNT-2026-0012,FX-112,UNSCHEDULED,Unscheduled check on FX-112 (SB-350),CRITICAL,2026-11-15,2026-11-17,,,ON_HOLD,,16616.94,0.0
+MNT-2026-0013,FX-113,INSPECTION,Inspection check on FX-113 (MC-763F),LOW,2026-09-10,2026-09-20,2026-09-10,2026-09-20,COMPLETED,Normal wear observed; parts serviced per simulated task card.,8756.71,9802.57
+MNT-2026-0014,FX-114,COMPONENT_REPLACEMENT,Component Replacement check on FX-114 (MC-748F),MEDIUM,2026-06-20,2026-06-30,2026-06-20,2026-06-30,COMPLETED,Normal wear observed; parts serviced per simulated task card.,27049.37,30264.03
+MNT-2026-0015,FX-115,REPAIR,Repair check on FX-115 (VU-208),HIGH,2026-06-28,2026-06-30,2026-06-28,2026-06-30,COMPLETED,Normal wear observed; parts serviced per simulated task card.,11649.49,10447.02
+MNT-2026-0016,FX-116,OVERHAUL,Overhaul check on FX-116 (AV-320N),CRITICAL,2026-07-29,2026-08-10,2026-07-29,,IN_PROGRESS,,7391.5,0.0
+MNT-2026-0017,FX-117,SCHEDULED,Scheduled check on FX-117 (AV-321X),LOW,2026-08-05,2026-08-12,2026-08-05,2026-08-12,COMPLETED,Normal wear observed; parts serviced per simulated task card.,27323.45,29507.21
+MNT-2026-0018,FX-118,PREVENTIVE,Preventive check on FX-118 (AV-350W),MEDIUM,2026-08-23,2026-08-26,2026-08-23,2026-08-26,COMPLETED,Normal wear observed; parts serviced per simulated task card.,22516.16,23978.62
+MNT-2026-0019,FX-119,CORRECTIVE,Corrective check on FX-119 (SK-738),HIGH,2026-12-15,2026-12-18,,,PLANNED,,22646.32,0.0
+MNT-2026-0020,FX-120,UNSCHEDULED,Unscheduled check on FX-120 (SK-789),CRITICAL,2026-03-31,2026-04-03,2026-03-31,2026-04-03,COMPLETED,Normal wear observed; parts serviced per simulated task card.,14978.6,15433.96
+MNT-2026-0021,FX-121,INSPECTION,Inspection check on FX-121 (SK-773),LOW,2026-02-15,2026-02-21,2026-02-15,2026-02-21,COMPLETED,Normal wear observed; parts serviced per simulated task card.,42890.68,44771.16
+MNT-2026-0022,FX-122,COMPONENT_REPLACEMENT,Component Replacement check on FX-122 (HR-190E),MEDIUM,2026-04-28,2026-05-05,2026-04-28,2026-05-05,COMPLETED,Normal wear observed; parts serviced per simulated task card.,43415.71,45680.93
+MNT-2026-0023,FX-123,REPAIR,Repair check on FX-123 (HR-175E),HIGH,2026-09-29,2026-10-06,2026-09-29,2026-10-06,COMPLETED,Normal wear observed; parts serviced per simulated task card.,31189.71,31696.61
+MNT-2026-0024,FX-124,OVERHAUL,Overhaul check on FX-124 (NT-400Q),CRITICAL,2026-09-03,2026-09-11,2026-09-03,2026-09-11,COMPLETED,Normal wear observed; parts serviced per simulated task card.,8525.7,9175.01
+MNT-2026-0025,FX-125,SCHEDULED,Scheduled check on FX-125 (NT-726),LOW,2026-05-11,2026-05-16,2026-05-11,2026-05-16,COMPLETED,Normal wear observed; parts serviced per simulated task card.,2632.04,2473.95
+MNT-2026-0026,FX-126,PREVENTIVE,Preventive check on FX-126 (SB-650),MEDIUM,2026-06-15,2026-06-18,2026-06-15,2026-06-18,COMPLETED,Normal wear observed; parts serviced per simulated task card.,35396.42,38095.76
+MNT-2026-0027,FX-127,CORRECTIVE,Corrective check on FX-127 (SB-350),HIGH,2026-09-29,2026-10-08,2026-09-29,2026-10-08,COMPLETED,Normal wear observed; parts serviced per simulated task card.,23573.3,25437.61
+MNT-2026-0028,FX-128,UNSCHEDULED,Unscheduled check on FX-128 (MC-763F),CRITICAL,2026-06-05,2026-06-14,2026-06-05,2026-06-14,COMPLETED,Normal wear observed; parts serviced per simulated task card.,37259.79,37138.5
+MNT-2026-0029,FX-129,INSPECTION,Inspection check on FX-129 (MC-748F),LOW,2026-02-09,2026-02-21,2026-02-09,2026-02-21,COMPLETED,Normal wear observed; parts serviced per simulated task card.,20531.86,19246.91
+MNT-2026-0030,FX-130,COMPONENT_REPLACEMENT,Component Replacement check on FX-130 (VU-208),MEDIUM,2026-08-24,2026-08-26,2026-08-24,2026-08-26,COMPLETED,Normal wear observed; parts serviced per simulated task card.,33436.3,37163.4
+MNT-2026-0031,FX-131,REPAIR,Repair check on FX-131 (AV-320N),HIGH,2026-05-25,2026-05-30,2026-05-25,,IN_PROGRESS,,39516.67,0.0
+MNT-2026-0032,FX-132,OVERHAUL,Overhaul check on FX-132 (AV-321X),CRITICAL,2026-02-04,2026-02-12,2026-02-04,2026-02-12,COMPLETED,Normal wear observed; parts serviced per simulated task card.,12711.31,15188.49
+MNT-2026-0033,FX-133,SCHEDULED,Scheduled check on FX-133 (AV-350W),LOW,2026-03-04,2026-03-12,2026-03-04,2026-03-12,COMPLETED,Normal wear observed; parts serviced per simulated task card.,39099.72,35070.67
+MNT-2026-0034,FX-134,PREVENTIVE,Preventive check on FX-134 (SK-738),MEDIUM,2026-05-20,2026-05-24,2026-05-20,2026-05-24,COMPLETED,Normal wear observed; parts serviced per simulated task card.,36708.78,39835.25
+MNT-2026-0035,FX-135,CORRECTIVE,Corrective check on FX-135 (SK-789),HIGH,2026-07-17,2026-07-29,2026-07-17,2026-07-29,COMPLETED,Normal wear observed; parts serviced per simulated task card.,27929.47,28523.44
+MNT-2026-0036,FX-136,UNSCHEDULED,Unscheduled check on FX-136 (SK-773),CRITICAL,2026-11-30,2026-12-03,,,PLANNED,,36832.61,0.0
+MNT-2026-0037,FX-137,INSPECTION,Inspection check on FX-137 (HR-190E),LOW,2026-02-18,2026-02-28,2026-02-18,2026-02-28,COMPLETED,Normal wear observed; parts serviced per simulated task card.,16565.72,15943.41
+MNT-2026-0038,FX-138,COMPONENT_REPLACEMENT,Component Replacement check on FX-138 (HR-175E),MEDIUM,2026-10-21,2026-10-24,2026-10-21,2026-10-24,COMPLETED,Normal wear observed; parts serviced per simulated task card.,15376.03,17399.85
+MNT-2026-0039,FX-139,REPAIR,Repair check on FX-139 (NT-400Q),HIGH,2026-06-16,2026-06-26,2026-06-16,2026-06-26,COMPLETED,Normal wear observed; parts serviced per simulated task card.,12909.63,15403.86
+MNT-2026-0040,FX-140,OVERHAUL,Overhaul check on FX-140 (NT-726),CRITICAL,2026-03-08,2026-03-11,2026-03-08,2026-03-11,COMPLETED,Normal wear observed; parts serviced per simulated task card.,43369.41,50493.98
+MNT-2026-0041,FX-141,SCHEDULED,Scheduled check on FX-141 (SB-650),LOW,2026-02-18,2026-02-23,2026-02-18,2026-02-23,COMPLETED,Normal wear observed; parts serviced per simulated task card.,39176.68,35288.6
+MNT-2026-0042,FX-142,PREVENTIVE,Preventive check on FX-142 (SB-350),MEDIUM,2026-03-27,2026-03-31,2026-03-27,2026-03-31,COMPLETED,Normal wear observed; parts serviced per simulated task card.,7605.46,7444.52
+MNT-2026-0043,FX-143,CORRECTIVE,Corrective check on FX-143 (MC-763F),HIGH,2026-05-25,2026-06-05,2026-05-25,2026-06-05,COMPLETED,Normal wear observed; parts serviced per simulated task card.,18400.29,16686.65
+MNT-2026-0044,FX-144,UNSCHEDULED,Unscheduled check on FX-144 (MC-748F),CRITICAL,2026-12-08,2026-12-13,,,SCHEDULED,,17632.55,0.0
+MNT-2026-0045,FX-145,INSPECTION,Inspection check on FX-145 (VU-208),LOW,2026-02-26,2026-03-09,2026-02-26,2026-03-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,36003.42,41675.89
+MNT-2026-0046,FX-146,COMPONENT_REPLACEMENT,Component Replacement check on FX-146 (AV-320N),MEDIUM,2026-08-13,2026-08-22,2026-08-13,,IN_PROGRESS,,34041.34,0.0
+MNT-2026-0047,FX-147,REPAIR,Repair check on FX-147 (AV-321X),HIGH,2026-07-26,2026-08-03,2026-07-26,2026-08-03,COMPLETED,Normal wear observed; parts serviced per simulated task card.,42821.13,42003.92
+MNT-2026-0048,FX-148,OVERHAUL,Overhaul check on FX-148 (AV-350W),CRITICAL,2026-01-20,2026-02-01,2026-01-20,2026-02-01,COMPLETED,Normal wear observed; parts serviced per simulated task card.,5279.6,6540.69
+MNT-2026-0049,FX-149,SCHEDULED,Scheduled check on FX-149 (SK-738),LOW,2026-12-10,2026-12-21,,,SCHEDULED,,38434.65,0.0
+MNT-2026-0050,FX-150,PREVENTIVE,Preventive check on FX-150 (SK-789),MEDIUM,2026-10-19,2026-10-26,2026-10-19,2026-10-26,COMPLETED,Normal wear observed; parts serviced per simulated task card.,10740.95,10975.72
+MNT-2026-0051,FX-101,CORRECTIVE,Corrective check on FX-101 (AV-320N),HIGH,2026-05-07,2026-05-15,2026-05-07,2026-05-15,COMPLETED,Normal wear observed; parts serviced per simulated task card.,12961.91,15312.39
+MNT-2026-0052,FX-102,UNSCHEDULED,Unscheduled check on FX-102 (AV-321X),CRITICAL,2026-07-10,2026-07-19,2026-07-10,2026-07-19,COMPLETED,Normal wear observed; parts serviced per simulated task card.,26513.49,28540.63
+MNT-2026-0053,FX-103,INSPECTION,Inspection check on FX-103 (AV-350W),LOW,2026-09-24,2026-09-30,2026-09-24,2026-09-30,COMPLETED,Normal wear observed; parts serviced per simulated task card.,40363.97,46616.41
+MNT-2026-0054,FX-104,COMPONENT_REPLACEMENT,Component Replacement check on FX-104 (SK-738),MEDIUM,2026-02-11,2026-02-13,2026-02-11,2026-02-13,COMPLETED,Normal wear observed; parts serviced per simulated task card.,28626.66,33913.46
+MNT-2026-0055,FX-105,REPAIR,Repair check on FX-105 (SK-789),HIGH,2026-01-27,2026-01-29,2026-01-27,2026-01-29,COMPLETED,Normal wear observed; parts serviced per simulated task card.,41909.16,38271.17
+MNT-2026-0056,FX-106,OVERHAUL,Overhaul check on FX-106 (SK-773),CRITICAL,2026-09-09,2026-09-10,2026-09-09,2026-09-10,COMPLETED,Normal wear observed; parts serviced per simulated task card.,44642.51,45585.35
+MNT-2026-0057,FX-107,SCHEDULED,Scheduled check on FX-107 (HR-190E),LOW,2026-03-27,2026-04-07,2026-03-27,2026-04-07,COMPLETED,Normal wear observed; parts serviced per simulated task card.,14421.71,17302.73
+MNT-2026-0058,FX-108,PREVENTIVE,Preventive check on FX-108 (HR-175E),MEDIUM,2026-06-08,2026-06-10,2026-06-08,2026-06-10,COMPLETED,Normal wear observed; parts serviced per simulated task card.,29870.95,28382.05
+MNT-2026-0059,FX-109,CORRECTIVE,Corrective check on FX-109 (NT-400Q),HIGH,2026-07-28,2026-08-08,2026-07-28,2026-08-08,COMPLETED,Normal wear observed; parts serviced per simulated task card.,40786.45,37368.95
+MNT-2026-0060,FX-110,UNSCHEDULED,Unscheduled check on FX-110 (NT-726),CRITICAL,2026-08-09,2026-08-20,2026-08-09,2026-08-20,COMPLETED,Normal wear observed; parts serviced per simulated task card.,14581.3,16473.61
+MNT-2026-0061,FX-111,INSPECTION,Inspection check on FX-111 (SB-650),LOW,2026-05-18,2026-05-25,2026-05-18,,IN_PROGRESS,,29910.25,0.0
+MNT-2026-0062,FX-112,COMPONENT_REPLACEMENT,Component Replacement check on FX-112 (SB-350),MEDIUM,2026-03-08,2026-03-09,2026-03-08,2026-03-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,10547.85,9294.51
+MNT-2026-0063,FX-113,REPAIR,Repair check on FX-113 (MC-763F),HIGH,2026-11-18,2026-11-22,,,SCHEDULED,,1606.77,0.0
+MNT-2026-0064,FX-114,OVERHAUL,Overhaul check on FX-114 (MC-748F),CRITICAL,2026-07-13,2026-07-15,2026-07-13,2026-07-15,COMPLETED,Normal wear observed; parts serviced per simulated task card.,44481.19,45323.02
+MNT-2026-0065,FX-115,SCHEDULED,Scheduled check on FX-115 (VU-208),LOW,2026-03-27,2026-04-04,2026-03-27,2026-04-04,COMPLETED,Normal wear observed; parts serviced per simulated task card.,4302.28,4316.17
+MNT-2026-0066,FX-116,PREVENTIVE,Preventive check on FX-116 (AV-320N),MEDIUM,2026-03-12,2026-03-14,2026-03-12,2026-03-14,COMPLETED,Normal wear observed; parts serviced per simulated task card.,14924.79,17945.5
+MNT-2026-0067,FX-117,CORRECTIVE,Corrective check on FX-117 (AV-321X),HIGH,2026-03-30,2026-04-06,2026-03-30,2026-04-06,COMPLETED,Normal wear observed; parts serviced per simulated task card.,35077.57,40383.51
+MNT-2026-0068,FX-118,UNSCHEDULED,Unscheduled check on FX-118 (AV-350W),CRITICAL,2026-03-28,2026-04-08,2026-03-28,2026-04-08,COMPLETED,Normal wear observed; parts serviced per simulated task card.,44690.78,40540.85
+MNT-2026-0069,FX-119,INSPECTION,Inspection check on FX-119 (SK-738),LOW,2026-10-17,2026-10-27,2026-10-17,2026-10-27,COMPLETED,Normal wear observed; parts serviced per simulated task card.,1571.19,1744.03
+MNT-2026-0070,FX-120,COMPONENT_REPLACEMENT,Component Replacement check on FX-120 (SK-789),MEDIUM,2026-09-01,2026-09-07,2026-09-01,2026-09-07,COMPLETED,Normal wear observed; parts serviced per simulated task card.,32842.52,36167.23
+MNT-2026-0071,FX-121,REPAIR,Repair check on FX-121 (SK-773),HIGH,2026-04-06,2026-04-13,2026-04-06,2026-04-13,COMPLETED,Normal wear observed; parts serviced per simulated task card.,28184.13,28943.79
+MNT-2026-0072,FX-122,OVERHAUL,Overhaul check on FX-122 (HR-190E),CRITICAL,2026-05-10,2026-05-12,2026-05-10,2026-05-12,COMPLETED,Normal wear observed; parts serviced per simulated task card.,40470.77,36666.73
+MNT-2026-0073,FX-123,SCHEDULED,Scheduled check on FX-123 (HR-175E),LOW,2026-03-23,2026-04-02,2026-03-23,2026-04-02,COMPLETED,Normal wear observed; parts serviced per simulated task card.,33174.4,32863.03
+MNT-2026-0074,FX-124,PREVENTIVE,Preventive check on FX-124 (NT-400Q),MEDIUM,2026-08-26,2026-09-01,2026-08-26,2026-09-01,COMPLETED,Normal wear observed; parts serviced per simulated task card.,35849.16,34024.96
+MNT-2026-0075,FX-125,CORRECTIVE,Corrective check on FX-125 (NT-726),HIGH,2026-12-15,2026-12-17,,,PLANNED,,25438.77,0.0
+MNT-2026-0076,FX-126,UNSCHEDULED,Unscheduled check on FX-126 (SB-650),CRITICAL,2026-11-22,2026-12-04,,,SCHEDULED,,35318.87,0.0
+MNT-2026-0077,FX-127,INSPECTION,Inspection check on FX-127 (SB-350),LOW,2026-02-01,2026-02-12,2026-02-01,2026-02-12,COMPLETED,Normal wear observed; parts serviced per simulated task card.,39561.23,36878.12
+MNT-2026-0078,FX-128,COMPONENT_REPLACEMENT,Component Replacement check on FX-128 (MC-763F),MEDIUM,2026-11-25,2026-12-04,,,PLANNED,,33955.55,0.0
+MNT-2026-0079,FX-129,REPAIR,Repair check on FX-129 (MC-748F),HIGH,2026-06-19,2026-06-30,2026-06-19,2026-06-30,COMPLETED,Normal wear observed; parts serviced per simulated task card.,3590.13,4341.06
+MNT-2026-0080,FX-130,OVERHAUL,Overhaul check on FX-130 (VU-208),CRITICAL,2026-05-21,2026-05-29,2026-05-21,2026-05-29,COMPLETED,Normal wear observed; parts serviced per simulated task card.,18101.79,17132.13
+MNT-2026-0081,FX-131,SCHEDULED,Scheduled check on FX-131 (AV-320N),LOW,2026-12-11,2026-12-21,,,PLANNED,,24338.95,0.0
+MNT-2026-0082,FX-132,PREVENTIVE,Preventive check on FX-132 (AV-321X),MEDIUM,2026-01-25,2026-01-31,2026-01-25,2026-01-31,COMPLETED,Normal wear observed; parts serviced per simulated task card.,42105.89,38012.91
+MNT-2026-0083,FX-133,CORRECTIVE,Corrective check on FX-133 (AV-350W),HIGH,2026-11-06,2026-11-13,,,SCHEDULED,,25130.4,0.0
+MNT-2026-0084,FX-134,UNSCHEDULED,Unscheduled check on FX-134 (SK-738),CRITICAL,2026-04-17,2026-04-25,2026-04-17,2026-04-25,COMPLETED,Normal wear observed; parts serviced per simulated task card.,43005.04,49806.15
+MNT-2026-0085,FX-135,INSPECTION,Inspection check on FX-135 (SK-789),LOW,2026-01-27,2026-02-06,2026-01-27,2026-02-06,COMPLETED,Normal wear observed; parts serviced per simulated task card.,4157.93,3970.3
+MNT-2026-0086,FX-136,COMPONENT_REPLACEMENT,Component Replacement check on FX-136 (SK-773),MEDIUM,2026-02-08,2026-02-09,2026-02-08,2026-02-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,42752.18,43145.07
+MNT-2026-0087,FX-137,REPAIR,Repair check on FX-137 (HR-190E),HIGH,2026-06-14,2026-06-25,2026-06-14,2026-06-25,COMPLETED,Normal wear observed; parts serviced per simulated task card.,32413.15,37496.96
+MNT-2026-0088,FX-138,OVERHAUL,Overhaul check on FX-138 (HR-175E),CRITICAL,2026-08-23,2026-09-04,2026-08-23,2026-09-04,COMPLETED,Normal wear observed; parts serviced per simulated task card.,18819.75,20818.69
+MNT-2026-0089,FX-139,SCHEDULED,Scheduled check on FX-139 (NT-400Q),LOW,2026-10-21,2026-10-31,2026-10-21,2026-10-31,COMPLETED,Normal wear observed; parts serviced per simulated task card.,7887.4,6968.04
+MNT-2026-0090,FX-140,PREVENTIVE,Preventive check on FX-140 (NT-726),MEDIUM,2026-02-28,2026-03-09,2026-02-28,2026-03-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,41536.51,51493.86
+MNT-2026-0091,FX-141,CORRECTIVE,Corrective check on FX-141 (SB-650),HIGH,2026-04-08,2026-04-17,2026-04-08,,IN_PROGRESS,,15511.66,0.0
+MNT-2026-0092,FX-142,UNSCHEDULED,Unscheduled check on FX-142 (SB-350),CRITICAL,2026-11-15,2026-11-26,,,SCHEDULED,,31030.24,0.0
+MNT-2026-0093,FX-143,INSPECTION,Inspection check on FX-143 (MC-763F),LOW,2026-02-21,2026-02-26,2026-02-21,2026-02-26,COMPLETED,Normal wear observed; parts serviced per simulated task card.,31802.0,36317.35
+MNT-2026-0094,FX-144,COMPONENT_REPLACEMENT,Component Replacement check on FX-144 (MC-748F),MEDIUM,2026-05-21,2026-05-22,2026-05-21,2026-05-22,COMPLETED,Normal wear observed; parts serviced per simulated task card.,11908.21,14526.24
+MNT-2026-0095,FX-145,REPAIR,Repair check on FX-145 (VU-208),HIGH,2026-03-19,2026-03-27,2026-03-19,2026-03-27,COMPLETED,Normal wear observed; parts serviced per simulated task card.,28018.6,24432.54
+MNT-2026-0096,FX-146,OVERHAUL,Overhaul check on FX-146 (AV-320N),CRITICAL,2026-12-26,2027-01-07,,,PLANNED,,6431.6,0.0
+MNT-2026-0097,FX-147,SCHEDULED,Scheduled check on FX-147 (AV-321X),LOW,2026-03-30,2026-04-11,2026-03-30,2026-04-11,COMPLETED,Normal wear observed; parts serviced per simulated task card.,1697.16,1779.58
+MNT-2026-0098,FX-148,PREVENTIVE,Preventive check on FX-148 (AV-350W),MEDIUM,2026-07-15,2026-07-24,2026-07-15,2026-07-24,COMPLETED,Normal wear observed; parts serviced per simulated task card.,23854.36,28124.36
+MNT-2026-0099,FX-149,CORRECTIVE,Corrective check on FX-149 (SK-738),HIGH,2026-05-31,2026-06-03,2026-05-31,2026-06-03,COMPLETED,Normal wear observed; parts serviced per simulated task card.,17487.88,20109.5
+MNT-2026-0100,FX-150,UNSCHEDULED,Unscheduled check on FX-150 (SK-789),CRITICAL,2026-06-05,2026-06-17,2026-06-05,2026-06-17,COMPLETED,Normal wear observed; parts serviced per simulated task card.,40024.97,46371.81
+MNT-2026-0101,FX-101,INSPECTION,Inspection check on FX-101 (AV-320N),LOW,2026-02-03,2026-02-09,2026-02-03,2026-02-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,36551.32,35045.12
+MNT-2026-0102,FX-102,COMPONENT_REPLACEMENT,Component Replacement check on FX-102 (AV-321X),MEDIUM,2026-02-20,2026-02-25,2026-02-20,2026-02-25,COMPLETED,Normal wear observed; parts serviced per simulated task card.,32399.76,35013.15
+MNT-2026-0103,FX-103,REPAIR,Repair check on FX-103 (AV-350W),HIGH,2026-02-27,2026-03-07,2026-02-27,2026-03-07,COMPLETED,Normal wear observed; parts serviced per simulated task card.,21137.66,21011.88
+MNT-2026-0104,FX-104,OVERHAUL,Overhaul check on FX-104 (SK-738),CRITICAL,2026-10-01,2026-10-11,2026-10-01,2026-10-11,COMPLETED,Normal wear observed; parts serviced per simulated task card.,8509.4,7768.44
+MNT-2026-0105,FX-105,SCHEDULED,Scheduled check on FX-105 (SK-789),LOW,2026-03-12,2026-03-22,2026-03-12,2026-03-22,COMPLETED,Normal wear observed; parts serviced per simulated task card.,30726.47,27535.02
+MNT-2026-0106,FX-106,PREVENTIVE,Preventive check on FX-106 (SK-773),MEDIUM,2026-10-06,2026-10-07,2026-10-06,,IN_PROGRESS,,3128.86,0.0
+MNT-2026-0107,FX-107,CORRECTIVE,Corrective check on FX-107 (HR-190E),HIGH,2026-01-25,2026-01-29,2026-01-25,2026-01-29,COMPLETED,Normal wear observed; parts serviced per simulated task card.,3213.99,3199.82
+MNT-2026-0108,FX-108,UNSCHEDULED,Unscheduled check on FX-108 (HR-175E),CRITICAL,2026-04-05,2026-04-08,2026-04-05,2026-04-08,COMPLETED,Normal wear observed; parts serviced per simulated task card.,41984.81,50087.63
+MNT-2026-0109,FX-109,INSPECTION,Inspection check on FX-109 (NT-400Q),LOW,2026-10-29,2026-11-10,,,SCHEDULED,,11033.77,0.0
+MNT-2026-0110,FX-110,COMPONENT_REPLACEMENT,Component Replacement check on FX-110 (NT-726),MEDIUM,2026-05-26,2026-06-02,2026-05-26,2026-06-02,COMPLETED,Normal wear observed; parts serviced per simulated task card.,41314.44,40404.45
+MNT-2026-0111,FX-111,REPAIR,Repair check on FX-111 (SB-650),HIGH,2026-02-27,2026-03-09,2026-02-27,2026-03-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,17529.0,18419.76
+MNT-2026-0112,FX-112,OVERHAUL,Overhaul check on FX-112 (SB-350),CRITICAL,2026-02-14,2026-02-17,2026-02-14,2026-02-17,COMPLETED,Normal wear observed; parts serviced per simulated task card.,10975.51,11593.54
+MNT-2026-0113,FX-113,SCHEDULED,Scheduled check on FX-113 (MC-763F),LOW,2026-02-11,2026-02-18,2026-02-11,2026-02-18,COMPLETED,Normal wear observed; parts serviced per simulated task card.,4218.98,4371.02
+MNT-2026-0114,FX-114,PREVENTIVE,Preventive check on FX-114 (MC-748F),MEDIUM,2026-06-12,2026-06-17,2026-06-12,2026-06-17,COMPLETED,Normal wear observed; parts serviced per simulated task card.,15535.78,16642.5
+MNT-2026-0115,FX-115,CORRECTIVE,Corrective check on FX-115 (VU-208),HIGH,2026-01-23,2026-01-29,2026-01-23,2026-01-29,COMPLETED,Normal wear observed; parts serviced per simulated task card.,9989.4,10743.83
+MNT-2026-0116,FX-116,UNSCHEDULED,Unscheduled check on FX-116 (AV-320N),CRITICAL,2026-06-23,2026-07-05,2026-06-23,2026-07-05,COMPLETED,Normal wear observed; parts serviced per simulated task card.,28475.03,29487.91
+MNT-2026-0117,FX-117,INSPECTION,Inspection check on FX-117 (AV-321X),LOW,2026-11-17,2026-11-25,,,PLANNED,,33281.89,0.0
+MNT-2026-0118,FX-118,COMPONENT_REPLACEMENT,Component Replacement check on FX-118 (AV-350W),MEDIUM,2026-10-25,2026-10-29,2026-10-25,2026-10-29,COMPLETED,Normal wear observed; parts serviced per simulated task card.,7794.81,9532.73
+MNT-2026-0119,FX-119,REPAIR,Repair check on FX-119 (SK-738),HIGH,2026-01-31,2026-02-04,2026-01-31,2026-02-04,COMPLETED,Normal wear observed; parts serviced per simulated task card.,24919.68,27520.71
+MNT-2026-0120,FX-120,OVERHAUL,Overhaul check on FX-120 (SK-789),CRITICAL,2026-01-23,2026-01-29,2026-01-23,2026-01-29,COMPLETED,Normal wear observed; parts serviced per simulated task card.,1264.04,1406.78
+MNT-2026-0121,FX-121,SCHEDULED,Scheduled check on FX-121 (SK-773),LOW,2026-06-25,2026-06-27,2026-06-25,,IN_PROGRESS,,10187.51,0.0
+MNT-2026-0122,FX-122,PREVENTIVE,Preventive check on FX-122 (HR-190E),MEDIUM,2026-05-20,2026-05-27,2026-05-20,2026-05-27,COMPLETED,Normal wear observed; parts serviced per simulated task card.,22750.86,19883.3
+MNT-2026-0123,FX-123,CORRECTIVE,Corrective check on FX-123 (HR-175E),HIGH,2026-04-01,2026-04-13,2026-04-01,2026-04-13,COMPLETED,Normal wear observed; parts serviced per simulated task card.,13456.35,11674.19
+MNT-2026-0124,FX-124,UNSCHEDULED,Unscheduled check on FX-124 (NT-400Q),CRITICAL,2026-05-17,2026-05-26,2026-05-17,2026-05-26,COMPLETED,Normal wear observed; parts serviced per simulated task card.,19291.89,23309.06
+MNT-2026-0125,FX-125,INSPECTION,Inspection check on FX-125 (NT-726),LOW,2026-09-10,2026-09-22,2026-09-10,2026-09-22,COMPLETED,Normal wear observed; parts serviced per simulated task card.,4918.73,4368.97
+MNT-2026-0126,FX-126,COMPONENT_REPLACEMENT,Component Replacement check on FX-126 (SB-650),MEDIUM,2026-03-28,2026-04-08,2026-03-28,2026-04-08,COMPLETED,Normal wear observed; parts serviced per simulated task card.,37114.37,32658.13
+MNT-2026-0127,FX-127,REPAIR,Repair check on FX-127 (SB-350),HIGH,2026-11-05,2026-11-06,2026-11-05,2026-11-06,COMPLETED,Normal wear observed; parts serviced per simulated task card.,20252.25,25025.45
+MNT-2026-0128,FX-128,OVERHAUL,Overhaul check on FX-128 (MC-763F),CRITICAL,2026-05-20,2026-05-25,2026-05-20,2026-05-25,COMPLETED,Normal wear observed; parts serviced per simulated task card.,12631.4,12328.29
+MNT-2026-0129,FX-129,SCHEDULED,Scheduled check on FX-129 (MC-748F),LOW,2026-08-08,2026-08-20,2026-08-08,2026-08-20,COMPLETED,Normal wear observed; parts serviced per simulated task card.,37637.21,36903.31
+MNT-2026-0130,FX-130,PREVENTIVE,Preventive check on FX-130 (VU-208),MEDIUM,2026-09-07,2026-09-12,2026-09-07,2026-09-12,COMPLETED,Normal wear observed; parts serviced per simulated task card.,11432.17,14032.1
+MNT-2026-0131,FX-131,CORRECTIVE,Corrective check on FX-131 (AV-320N),HIGH,2026-03-29,2026-04-08,2026-03-29,2026-04-08,COMPLETED,Normal wear observed; parts serviced per simulated task card.,5973.01,5329.5
+MNT-2026-0132,FX-132,UNSCHEDULED,Unscheduled check on FX-132 (AV-321X),CRITICAL,2026-09-06,2026-09-14,2026-09-06,2026-09-14,COMPLETED,Normal wear observed; parts serviced per simulated task card.,14954.66,13433.69
+MNT-2026-0133,FX-133,INSPECTION,Inspection check on FX-133 (AV-350W),LOW,2026-07-21,2026-07-25,2026-07-21,2026-07-25,COMPLETED,Normal wear observed; parts serviced per simulated task card.,20993.97,21735.87
+MNT-2026-0134,FX-134,COMPONENT_REPLACEMENT,Component Replacement check on FX-134 (SK-738),MEDIUM,2026-03-21,2026-03-23,2026-03-21,2026-03-23,COMPLETED,Normal wear observed; parts serviced per simulated task card.,8103.55,9111.81
+MNT-2026-0135,FX-135,REPAIR,Repair check on FX-135 (SK-789),HIGH,2026-11-23,2026-11-24,,,PLANNED,,37813.5,0.0
+MNT-2026-0136,FX-136,OVERHAUL,Overhaul check on FX-136 (SK-773),CRITICAL,2026-07-05,2026-07-08,2026-07-05,,IN_PROGRESS,,5195.13,0.0
+MNT-2026-0137,FX-137,SCHEDULED,Scheduled check on FX-137 (HR-190E),LOW,2026-05-26,2026-06-01,2026-05-26,2026-06-01,COMPLETED,Normal wear observed; parts serviced per simulated task card.,18555.51,16135.5
+MNT-2026-0138,FX-138,PREVENTIVE,Preventive check on FX-138 (HR-175E),MEDIUM,2026-06-21,2026-06-26,2026-06-21,2026-06-26,COMPLETED,Normal wear observed; parts serviced per simulated task card.,37119.93,34133.52
+MNT-2026-0139,FX-139,CORRECTIVE,Corrective check on FX-139 (NT-400Q),HIGH,2026-08-14,2026-08-22,2026-08-14,2026-08-22,COMPLETED,Normal wear observed; parts serviced per simulated task card.,25550.77,27340.56
+MNT-2026-0140,FX-140,UNSCHEDULED,Unscheduled check on FX-140 (NT-726),CRITICAL,2026-03-08,2026-03-16,2026-03-08,2026-03-16,COMPLETED,Normal wear observed; parts serviced per simulated task card.,5663.54,6612.32
+MNT-2026-0141,FX-141,INSPECTION,Inspection check on FX-141 (SB-650),LOW,2026-03-22,2026-03-23,2026-03-22,2026-03-23,COMPLETED,Normal wear observed; parts serviced per simulated task card.,3901.11,4534.59
+MNT-2026-0142,FX-142,COMPONENT_REPLACEMENT,Component Replacement check on FX-142 (SB-350),MEDIUM,2026-05-12,2026-05-15,2026-05-12,2026-05-15,COMPLETED,Normal wear observed; parts serviced per simulated task card.,9878.23,9979.31
+MNT-2026-0143,FX-143,REPAIR,Repair check on FX-143 (MC-763F),HIGH,2026-12-07,2026-12-18,,,PLANNED,,26705.78,0.0
+MNT-2026-0144,FX-144,OVERHAUL,Overhaul check on FX-144 (MC-748F),CRITICAL,2026-05-31,2026-06-02,2026-05-31,2026-06-02,COMPLETED,Normal wear observed; parts serviced per simulated task card.,2154.85,1887.19
+MNT-2026-0145,FX-145,SCHEDULED,Scheduled check on FX-145 (VU-208),LOW,2026-12-15,2026-12-23,,,PLANNED,,5228.66,0.0
+MNT-2026-0146,FX-146,PREVENTIVE,Preventive check on FX-146 (AV-320N),MEDIUM,2026-07-07,2026-07-09,2026-07-07,2026-07-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,3070.1,3175.71
+MNT-2026-0147,FX-147,CORRECTIVE,Corrective check on FX-147 (AV-321X),HIGH,2026-04-15,2026-04-25,2026-04-15,2026-04-25,COMPLETED,Normal wear observed; parts serviced per simulated task card.,20172.25,22991.77
+MNT-2026-0148,FX-148,UNSCHEDULED,Unscheduled check on FX-148 (AV-350W),CRITICAL,2026-09-30,2026-10-01,2026-09-30,2026-10-01,COMPLETED,Normal wear observed; parts serviced per simulated task card.,17963.55,18334.78
+MNT-2026-0149,FX-149,INSPECTION,Inspection check on FX-149 (SK-738),LOW,2026-07-19,2026-07-23,2026-07-19,2026-07-23,COMPLETED,Normal wear observed; parts serviced per simulated task card.,40983.72,39344.07
+MNT-2026-0150,FX-150,COMPONENT_REPLACEMENT,Component Replacement check on FX-150 (SK-789),MEDIUM,2026-09-04,2026-09-07,2026-09-04,2026-09-07,COMPLETED,Normal wear observed; parts serviced per simulated task card.,2717.65,2983.08
+MNT-2026-0151,FX-101,REPAIR,Repair check on FX-101 (AV-320N),HIGH,2026-05-24,2026-06-04,2026-05-24,,IN_PROGRESS,,14125.61,0.0
+MNT-2026-0152,FX-102,OVERHAUL,Overhaul check on FX-102 (AV-321X),CRITICAL,2026-08-17,2026-08-26,2026-08-17,2026-08-26,COMPLETED,Normal wear observed; parts serviced per simulated task card.,22181.55,19632.64
+MNT-2026-0153,FX-103,SCHEDULED,Scheduled check on FX-103 (AV-350W),LOW,2026-08-03,2026-08-06,2026-08-03,2026-08-06,COMPLETED,Normal wear observed; parts serviced per simulated task card.,19562.49,21656.87
+MNT-2026-0154,FX-104,PREVENTIVE,Preventive check on FX-104 (SK-738),MEDIUM,2026-10-15,2026-10-19,2026-10-15,2026-10-19,COMPLETED,Normal wear observed; parts serviced per simulated task card.,28827.04,33752.64
+MNT-2026-0155,FX-105,CORRECTIVE,Corrective check on FX-105 (SK-789),HIGH,2026-01-28,2026-02-04,2026-01-28,2026-02-04,COMPLETED,Normal wear observed; parts serviced per simulated task card.,35447.91,35222.63
+MNT-2026-0156,FX-106,UNSCHEDULED,Unscheduled check on FX-106 (SK-773),CRITICAL,2026-10-24,2026-11-01,2026-10-24,2026-11-01,COMPLETED,Normal wear observed; parts serviced per simulated task card.,16268.69,17509.35
+MNT-2026-0157,FX-107,INSPECTION,Inspection check on FX-107 (HR-190E),LOW,2026-07-02,2026-07-09,2026-07-02,2026-07-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,13045.08,11224.32
+MNT-2026-0158,FX-108,COMPONENT_REPLACEMENT,Component Replacement check on FX-108 (HR-175E),MEDIUM,2026-11-20,2026-11-24,,,PLANNED,,40434.5,0.0
+MNT-2026-0159,FX-109,REPAIR,Repair check on FX-109 (NT-400Q),HIGH,2026-06-11,2026-06-12,2026-06-11,2026-06-12,COMPLETED,Normal wear observed; parts serviced per simulated task card.,36619.04,38035.24
+MNT-2026-0160,FX-110,OVERHAUL,Overhaul check on FX-110 (NT-726),CRITICAL,2026-07-21,2026-07-31,2026-07-21,2026-07-31,COMPLETED,Normal wear observed; parts serviced per simulated task card.,44982.73,55760.23
+MNT-2026-0161,FX-111,SCHEDULED,Scheduled check on FX-111 (SB-650),LOW,2026-03-11,2026-03-15,2026-03-11,2026-03-15,COMPLETED,Normal wear observed; parts serviced per simulated task card.,29970.66,28670.26
+MNT-2026-0162,FX-112,PREVENTIVE,Preventive check on FX-112 (SB-350),MEDIUM,2026-02-16,2026-02-20,2026-02-16,2026-02-20,COMPLETED,Normal wear observed; parts serviced per simulated task card.,26415.31,32835.97
+MNT-2026-0163,FX-113,CORRECTIVE,Corrective check on FX-113 (MC-763F),HIGH,2026-08-05,2026-08-11,2026-08-05,2026-08-11,COMPLETED,Normal wear observed; parts serviced per simulated task card.,42162.02,52559.88
+MNT-2026-0164,FX-114,UNSCHEDULED,Unscheduled check on FX-114 (MC-748F),CRITICAL,2026-04-17,2026-04-20,2026-04-17,2026-04-20,COMPLETED,Normal wear observed; parts serviced per simulated task card.,11560.94,11297.37
+MNT-2026-0165,FX-115,INSPECTION,Inspection check on FX-115 (VU-208),LOW,2026-07-21,2026-07-31,2026-07-21,2026-07-31,COMPLETED,Normal wear observed; parts serviced per simulated task card.,2435.45,2752.6
+MNT-2026-0166,FX-116,COMPONENT_REPLACEMENT,Component Replacement check on FX-116 (AV-320N),MEDIUM,2026-11-05,2026-11-15,2026-11-05,,IN_PROGRESS,,25864.17,0.0
+MNT-2026-0167,FX-117,REPAIR,Repair check on FX-117 (AV-321X),HIGH,2026-04-25,2026-05-03,2026-04-25,2026-05-03,COMPLETED,Normal wear observed; parts serviced per simulated task card.,24945.06,22955.01
+MNT-2026-0168,FX-118,OVERHAUL,Overhaul check on FX-118 (AV-350W),CRITICAL,2026-02-07,2026-02-09,2026-02-07,2026-02-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,3660.16,3992.01
+MNT-2026-0169,FX-119,SCHEDULED,Scheduled check on FX-119 (SK-738),LOW,2026-01-29,2026-02-07,2026-01-29,2026-02-07,COMPLETED,Normal wear observed; parts serviced per simulated task card.,22135.92,21752.83
+MNT-2026-0170,FX-120,PREVENTIVE,Preventive check on FX-120 (SK-789),MEDIUM,2026-11-29,2026-12-03,,,PLANNED,,16125.25,0.0
+MNT-2026-0171,FX-121,CORRECTIVE,Corrective check on FX-121 (SK-773),HIGH,2026-04-19,2026-04-25,2026-04-19,2026-04-25,COMPLETED,Normal wear observed; parts serviced per simulated task card.,3808.55,3462.29
+MNT-2026-0172,FX-122,UNSCHEDULED,Unscheduled check on FX-122 (HR-190E),CRITICAL,2026-04-01,2026-04-03,2026-04-01,2026-04-03,COMPLETED,Normal wear observed; parts serviced per simulated task card.,38275.86,45711.63
+MNT-2026-0173,FX-123,INSPECTION,Inspection check on FX-123 (HR-175E),LOW,2026-02-25,2026-03-03,2026-02-25,2026-03-03,COMPLETED,Normal wear observed; parts serviced per simulated task card.,32058.76,35740.9
+MNT-2026-0174,FX-124,COMPONENT_REPLACEMENT,Component Replacement check on FX-124 (NT-400Q),MEDIUM,2026-11-15,2026-11-17,,,ON_HOLD,,14417.31,0.0
+MNT-2026-0175,FX-125,REPAIR,Repair check on FX-125 (NT-726),HIGH,2026-03-29,2026-04-01,2026-03-29,2026-04-01,COMPLETED,Normal wear observed; parts serviced per simulated task card.,33277.02,34100.54
+MNT-2026-0176,FX-126,OVERHAUL,Overhaul check on FX-126 (SB-650),CRITICAL,2026-12-12,2026-12-20,,,SCHEDULED,,8830.08,0.0
+MNT-2026-0177,FX-127,SCHEDULED,Scheduled check on FX-127 (SB-350),LOW,2026-11-02,2026-11-14,,,SCHEDULED,,10977.79,0.0
+MNT-2026-0178,FX-128,PREVENTIVE,Preventive check on FX-128 (MC-763F),MEDIUM,2026-11-16,2026-11-19,,,SCHEDULED,,14638.86,0.0
+MNT-2026-0179,FX-129,CORRECTIVE,Corrective check on FX-129 (MC-748F),HIGH,2026-06-18,2026-06-21,2026-06-18,2026-06-21,COMPLETED,Normal wear observed; parts serviced per simulated task card.,8983.62,7642.54
+MNT-2026-0180,FX-130,UNSCHEDULED,Unscheduled check on FX-130 (VU-208),CRITICAL,2026-11-08,2026-11-15,,,SCHEDULED,,2618.36,0.0
+MNT-2026-0181,FX-131,INSPECTION,Inspection check on FX-131 (AV-320N),LOW,2026-11-23,2026-11-29,,,PLANNED,,29216.53,0.0
+MNT-2026-0182,FX-132,COMPONENT_REPLACEMENT,Component Replacement check on FX-132 (AV-321X),MEDIUM,2026-03-13,2026-03-21,2026-03-13,2026-03-21,COMPLETED,Normal wear observed; parts serviced per simulated task card.,7360.18,8450.5
+MNT-2026-0183,FX-133,REPAIR,Repair check on FX-133 (AV-350W),HIGH,2026-05-20,2026-05-26,2026-05-20,2026-05-26,COMPLETED,Normal wear observed; parts serviced per simulated task card.,44228.23,40564.14
+MNT-2026-0184,FX-134,OVERHAUL,Overhaul check on FX-134 (SK-738),CRITICAL,2026-03-05,2026-03-17,2026-03-05,2026-03-17,COMPLETED,Normal wear observed; parts serviced per simulated task card.,30547.08,34876.04
+MNT-2026-0185,FX-135,SCHEDULED,Scheduled check on FX-135 (SK-789),LOW,2026-07-09,2026-07-17,2026-07-09,2026-07-17,COMPLETED,Normal wear observed; parts serviced per simulated task card.,1699.13,1586.77
+MNT-2026-0186,FX-136,PREVENTIVE,Preventive check on FX-136 (SK-773),MEDIUM,2026-02-22,2026-02-28,2026-02-22,2026-02-28,COMPLETED,Normal wear observed; parts serviced per simulated task card.,12441.62,11113.03
+MNT-2026-0187,FX-137,CORRECTIVE,Corrective check on FX-137 (HR-190E),HIGH,2026-01-19,2026-01-20,2026-01-19,2026-01-20,COMPLETED,Normal wear observed; parts serviced per simulated task card.,18104.04,20693.53
+MNT-2026-0188,FX-138,UNSCHEDULED,Unscheduled check on FX-138 (HR-175E),CRITICAL,2026-04-14,2026-04-21,2026-04-14,2026-04-21,COMPLETED,Normal wear observed; parts serviced per simulated task card.,22796.99,22830.84
+MNT-2026-0189,FX-139,INSPECTION,Inspection check on FX-139 (NT-400Q),LOW,2026-10-25,2026-11-01,2026-10-25,2026-11-01,COMPLETED,Normal wear observed; parts serviced per simulated task card.,5642.57,5878.41
+MNT-2026-0190,FX-140,COMPONENT_REPLACEMENT,Component Replacement check on FX-140 (NT-726),MEDIUM,2026-11-10,2026-11-21,,,SCHEDULED,,11080.52,0.0
+MNT-2026-0191,FX-141,REPAIR,Repair check on FX-141 (SB-650),HIGH,2026-09-07,2026-09-09,2026-09-07,2026-09-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,36204.72,31257.89
+MNT-2026-0192,FX-142,OVERHAUL,Overhaul check on FX-142 (SB-350),CRITICAL,2026-01-29,2026-02-04,2026-01-29,2026-02-04,COMPLETED,Normal wear observed; parts serviced per simulated task card.,12637.39,11271.16
+MNT-2026-0193,FX-143,SCHEDULED,Scheduled check on FX-143 (MC-763F),LOW,2026-07-13,2026-07-16,2026-07-13,2026-07-16,COMPLETED,Normal wear observed; parts serviced per simulated task card.,40091.39,36658.04
+MNT-2026-0194,FX-144,PREVENTIVE,Preventive check on FX-144 (MC-748F),MEDIUM,2026-02-26,2026-03-07,2026-02-26,2026-03-07,COMPLETED,Normal wear observed; parts serviced per simulated task card.,42452.34,52692.55
+MNT-2026-0195,FX-145,CORRECTIVE,Corrective check on FX-145 (VU-208),HIGH,2026-07-11,2026-07-21,2026-07-11,2026-07-21,COMPLETED,Normal wear observed; parts serviced per simulated task card.,44355.09,53549.48
+MNT-2026-0196,FX-146,UNSCHEDULED,Unscheduled check on FX-146 (AV-320N),CRITICAL,2026-02-03,2026-02-10,2026-02-03,,IN_PROGRESS,,42478.97,0.0
+MNT-2026-0197,FX-147,INSPECTION,Inspection check on FX-147 (AV-321X),LOW,2026-04-13,2026-04-23,2026-04-13,2026-04-23,COMPLETED,Normal wear observed; parts serviced per simulated task card.,40171.19,36669.93
+MNT-2026-0198,FX-148,COMPONENT_REPLACEMENT,Component Replacement check on FX-148 (AV-350W),MEDIUM,2026-03-11,2026-03-17,2026-03-11,2026-03-17,COMPLETED,Normal wear observed; parts serviced per simulated task card.,10203.11,9448.02
+MNT-2026-0199,FX-149,REPAIR,Repair check on FX-149 (SK-738),HIGH,2026-10-29,2026-11-10,,,SCHEDULED,,30134.19,0.0
+MNT-2026-0200,FX-150,OVERHAUL,Overhaul check on FX-150 (SK-789),CRITICAL,2026-06-20,2026-06-24,2026-06-20,2026-06-24,COMPLETED,Normal wear observed; parts serviced per simulated task card.,5401.12,5439.8
+MNT-2026-0201,FX-101,SCHEDULED,Scheduled check on FX-101 (AV-320N),LOW,2026-10-27,2026-11-04,2026-10-27,2026-11-04,COMPLETED,Normal wear observed; parts serviced per simulated task card.,7927.24,7882.3
+MNT-2026-0202,FX-102,PREVENTIVE,Preventive check on FX-102 (AV-321X),MEDIUM,2026-08-25,2026-08-27,2026-08-25,2026-08-27,COMPLETED,Normal wear observed; parts serviced per simulated task card.,14101.27,15720.21
+MNT-2026-0203,FX-103,CORRECTIVE,Corrective check on FX-103 (AV-350W),HIGH,2026-11-22,2026-11-30,,,PLANNED,,5448.03,0.0
+MNT-2026-0204,FX-104,UNSCHEDULED,Unscheduled check on FX-104 (SK-738),CRITICAL,2026-05-04,2026-05-07,2026-05-04,2026-05-07,COMPLETED,Normal wear observed; parts serviced per simulated task card.,29152.75,36173.4
+MNT-2026-0205,FX-105,INSPECTION,Inspection check on FX-105 (SK-789),LOW,2026-09-18,2026-09-20,2026-09-18,2026-09-20,COMPLETED,Normal wear observed; parts serviced per simulated task card.,14705.88,14838.04
+MNT-2026-0206,FX-106,COMPONENT_REPLACEMENT,Component Replacement check on FX-106 (SK-773),MEDIUM,2026-09-26,2026-10-07,2026-09-26,2026-10-07,COMPLETED,Normal wear observed; parts serviced per simulated task card.,12807.19,14174.31
+MNT-2026-0207,FX-107,REPAIR,Repair check on FX-107 (HR-190E),HIGH,2026-08-05,2026-08-08,2026-08-05,2026-08-08,COMPLETED,Normal wear observed; parts serviced per simulated task card.,17450.7,17495.69
+MNT-2026-0208,FX-108,OVERHAUL,Overhaul check on FX-108 (HR-175E),CRITICAL,2026-04-24,2026-05-02,2026-04-24,2026-05-02,COMPLETED,Normal wear observed; parts serviced per simulated task card.,3154.22,3235.9
+MNT-2026-0209,FX-109,SCHEDULED,Scheduled check on FX-109 (NT-400Q),LOW,2026-06-02,2026-06-06,2026-06-02,2026-06-06,COMPLETED,Normal wear observed; parts serviced per simulated task card.,37864.05,40730.31
+MNT-2026-0210,FX-110,PREVENTIVE,Preventive check on FX-110 (NT-726),MEDIUM,2026-04-06,2026-04-18,2026-04-06,2026-04-18,COMPLETED,Normal wear observed; parts serviced per simulated task card.,30435.12,26913.26
+MNT-2026-0211,FX-111,CORRECTIVE,Corrective check on FX-111 (SB-650),HIGH,2026-07-14,2026-07-23,2026-07-14,,IN_PROGRESS,,19332.62,0.0
+MNT-2026-0212,FX-112,UNSCHEDULED,Unscheduled check on FX-112 (SB-350),CRITICAL,2026-11-16,2026-11-20,,,PLANNED,,38026.92,0.0
+MNT-2026-0213,FX-113,INSPECTION,Inspection check on FX-113 (MC-763F),LOW,2026-10-13,2026-10-20,2026-10-13,2026-10-20,COMPLETED,Normal wear observed; parts serviced per simulated task card.,43494.49,48923.78
+MNT-2026-0214,FX-114,COMPONENT_REPLACEMENT,Component Replacement check on FX-114 (MC-748F),MEDIUM,2026-09-19,2026-09-29,2026-09-19,2026-09-29,COMPLETED,Normal wear observed; parts serviced per simulated task card.,39816.44,41429.2
+MNT-2026-0215,FX-115,REPAIR,Repair check on FX-115 (VU-208),HIGH,2026-02-28,2026-03-07,2026-02-28,2026-03-07,COMPLETED,Normal wear observed; parts serviced per simulated task card.,40741.64,46271.19
+MNT-2026-0216,FX-116,OVERHAUL,Overhaul check on FX-116 (AV-320N),CRITICAL,2026-10-03,2026-10-13,2026-10-03,2026-10-13,COMPLETED,Normal wear observed; parts serviced per simulated task card.,40639.93,47556.04
+MNT-2026-0217,FX-117,SCHEDULED,Scheduled check on FX-117 (AV-321X),LOW,2026-12-02,2026-12-05,,,PLANNED,,42777.36,0.0
+MNT-2026-0218,FX-118,PREVENTIVE,Preventive check on FX-118 (AV-350W),MEDIUM,2026-09-05,2026-09-08,2026-09-05,2026-09-08,COMPLETED,Normal wear observed; parts serviced per simulated task card.,42768.89,39213.34
+MNT-2026-0219,FX-119,CORRECTIVE,Corrective check on FX-119 (SK-738),HIGH,2026-05-07,2026-05-11,2026-05-07,2026-05-11,COMPLETED,Normal wear observed; parts serviced per simulated task card.,6726.95,6857.12
+MNT-2026-0220,FX-120,UNSCHEDULED,Unscheduled check on FX-120 (SK-789),CRITICAL,2026-08-29,2026-09-02,2026-08-29,2026-09-02,COMPLETED,Normal wear observed; parts serviced per simulated task card.,44880.39,49408.39
+MNT-2026-0221,FX-121,INSPECTION,Inspection check on FX-121 (SK-773),LOW,2026-11-19,2026-11-24,,,SCHEDULED,,41093.24,0.0
+MNT-2026-0222,FX-122,COMPONENT_REPLACEMENT,Component Replacement check on FX-122 (HR-190E),MEDIUM,2026-02-22,2026-02-24,2026-02-22,2026-02-24,COMPLETED,Normal wear observed; parts serviced per simulated task card.,18198.74,18361.47
+MNT-2026-0223,FX-123,REPAIR,Repair check on FX-123 (HR-175E),HIGH,2026-07-04,2026-07-09,2026-07-04,2026-07-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,23962.34,29158.93
+MNT-2026-0224,FX-124,OVERHAUL,Overhaul check on FX-124 (NT-400Q),CRITICAL,2026-01-25,2026-02-06,2026-01-25,2026-02-06,COMPLETED,Normal wear observed; parts serviced per simulated task card.,28489.94,30171.55
+MNT-2026-0225,FX-125,SCHEDULED,Scheduled check on FX-125 (NT-726),LOW,2026-08-21,2026-08-23,2026-08-21,2026-08-23,COMPLETED,Normal wear observed; parts serviced per simulated task card.,19352.58,17596.91
+MNT-2026-0226,FX-126,PREVENTIVE,Preventive check on FX-126 (SB-650),MEDIUM,2026-11-16,2026-11-26,,,PLANNED,,41711.85,0.0
+MNT-2026-0227,FX-127,CORRECTIVE,Corrective check on FX-127 (SB-350),HIGH,2026-11-03,2026-11-05,2026-11-03,2026-11-05,COMPLETED,Normal wear observed; parts serviced per simulated task card.,35615.66,42631.59
+MNT-2026-0228,FX-128,UNSCHEDULED,Unscheduled check on FX-128 (MC-763F),CRITICAL,2026-07-14,2026-07-21,2026-07-14,2026-07-21,COMPLETED,Normal wear observed; parts serviced per simulated task card.,12769.18,14198.24
+MNT-2026-0229,FX-129,INSPECTION,Inspection check on FX-129 (MC-748F),LOW,2026-11-07,2026-11-17,,,ON_HOLD,,2841.0,0.0
+MNT-2026-0230,FX-130,COMPONENT_REPLACEMENT,Component Replacement check on FX-130 (VU-208),MEDIUM,2026-06-09,2026-06-16,2026-06-09,2026-06-16,COMPLETED,Normal wear observed; parts serviced per simulated task card.,7500.75,8201.79
+MNT-2026-0231,FX-131,REPAIR,Repair check on FX-131 (AV-320N),HIGH,2026-08-12,2026-08-13,2026-08-12,2026-08-13,COMPLETED,Normal wear observed; parts serviced per simulated task card.,18535.72,22272.21
+MNT-2026-0232,FX-132,OVERHAUL,Overhaul check on FX-132 (AV-321X),CRITICAL,2026-05-20,2026-05-21,2026-05-20,2026-05-21,COMPLETED,Normal wear observed; parts serviced per simulated task card.,33863.84,41257.47
+MNT-2026-0233,FX-133,SCHEDULED,Scheduled check on FX-133 (AV-350W),LOW,2026-07-28,2026-07-29,2026-07-28,2026-07-29,COMPLETED,Normal wear observed; parts serviced per simulated task card.,15998.53,18677.66
+MNT-2026-0234,FX-134,PREVENTIVE,Preventive check on FX-134 (SK-738),MEDIUM,2026-06-27,2026-07-02,2026-06-27,2026-07-02,COMPLETED,Normal wear observed; parts serviced per simulated task card.,38116.68,45484.4
+MNT-2026-0235,FX-135,CORRECTIVE,Corrective check on FX-135 (SK-789),HIGH,2026-03-10,2026-03-14,2026-03-10,2026-03-14,COMPLETED,Normal wear observed; parts serviced per simulated task card.,7086.09,8784.54
+MNT-2026-0236,FX-136,UNSCHEDULED,Unscheduled check on FX-136 (SK-773),CRITICAL,2026-09-02,2026-09-08,2026-09-02,2026-09-08,COMPLETED,Normal wear observed; parts serviced per simulated task card.,13000.6,13217.83
+MNT-2026-0237,FX-137,INSPECTION,Inspection check on FX-137 (HR-190E),LOW,2026-12-15,2026-12-17,,,PLANNED,,20547.19,0.0
+MNT-2026-0238,FX-138,COMPONENT_REPLACEMENT,Component Replacement check on FX-138 (HR-175E),MEDIUM,2026-08-15,2026-08-27,2026-08-15,2026-08-27,COMPLETED,Normal wear observed; parts serviced per simulated task card.,22419.36,23688.31
+MNT-2026-0239,FX-139,REPAIR,Repair check on FX-139 (NT-400Q),HIGH,2026-07-29,2026-07-30,2026-07-29,2026-07-30,COMPLETED,Normal wear observed; parts serviced per simulated task card.,23768.81,21714.92
+MNT-2026-0240,FX-140,OVERHAUL,Overhaul check on FX-140 (NT-726),CRITICAL,2026-06-27,2026-07-09,2026-06-27,2026-07-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,23397.63,21157.54
+MNT-2026-0241,FX-141,SCHEDULED,Scheduled check on FX-141 (SB-650),LOW,2026-10-14,2026-10-24,2026-10-14,,IN_PROGRESS,,2467.93,0.0
+MNT-2026-0242,FX-142,PREVENTIVE,Preventive check on FX-142 (SB-350),MEDIUM,2026-04-27,2026-05-01,2026-04-27,2026-05-01,COMPLETED,Normal wear observed; parts serviced per simulated task card.,37859.58,35958.88
+MNT-2026-0243,FX-143,CORRECTIVE,Corrective check on FX-143 (MC-763F),HIGH,2026-09-09,2026-09-10,2026-09-09,2026-09-10,COMPLETED,Normal wear observed; parts serviced per simulated task card.,41409.76,46869.79
+MNT-2026-0244,FX-144,UNSCHEDULED,Unscheduled check on FX-144 (MC-748F),CRITICAL,2026-06-08,2026-06-14,2026-06-08,2026-06-14,COMPLETED,Normal wear observed; parts serviced per simulated task card.,37269.58,39209.48
+MNT-2026-0245,FX-145,INSPECTION,Inspection check on FX-145 (VU-208),LOW,2026-12-10,2026-12-12,,,PLANNED,,11796.89,0.0
+MNT-2026-0246,FX-146,COMPONENT_REPLACEMENT,Component Replacement check on FX-146 (AV-320N),MEDIUM,2026-09-26,2026-10-06,2026-09-26,2026-10-06,COMPLETED,Normal wear observed; parts serviced per simulated task card.,20739.33,25596.65
+MNT-2026-0247,FX-147,REPAIR,Repair check on FX-147 (AV-321X),HIGH,2026-09-18,2026-09-28,2026-09-18,2026-09-28,COMPLETED,Normal wear observed; parts serviced per simulated task card.,25348.42,25036.62
+MNT-2026-0248,FX-148,OVERHAUL,Overhaul check on FX-148 (AV-350W),CRITICAL,2026-05-31,2026-06-12,2026-05-31,2026-06-12,COMPLETED,Normal wear observed; parts serviced per simulated task card.,37592.11,33312.5
+MNT-2026-0249,FX-149,SCHEDULED,Scheduled check on FX-149 (SK-738),LOW,2026-02-02,2026-02-09,2026-02-02,2026-02-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,3374.72,4021.08
+MNT-2026-0250,FX-150,PREVENTIVE,Preventive check on FX-150 (SK-789),MEDIUM,2026-05-08,2026-05-12,2026-05-08,2026-05-12,COMPLETED,Normal wear observed; parts serviced per simulated task card.,29555.24,33133.73
+MNT-2026-0251,FX-101,CORRECTIVE,Corrective check on FX-101 (AV-320N),HIGH,2026-06-05,2026-06-16,2026-06-05,2026-06-16,COMPLETED,Normal wear observed; parts serviced per simulated task card.,19136.42,16419.45
+MNT-2026-0252,FX-102,UNSCHEDULED,Unscheduled check on FX-102 (AV-321X),CRITICAL,2026-01-23,2026-01-31,2026-01-23,2026-01-31,COMPLETED,Normal wear observed; parts serviced per simulated task card.,41124.38,45604.82
+MNT-2026-0253,FX-103,INSPECTION,Inspection check on FX-103 (AV-350W),LOW,2026-11-22,2026-11-23,,,PLANNED,,12254.7,0.0
+MNT-2026-0254,FX-104,COMPONENT_REPLACEMENT,Component Replacement check on FX-104 (SK-738),MEDIUM,2026-06-24,2026-07-06,2026-06-24,2026-07-06,COMPLETED,Normal wear observed; parts serviced per simulated task card.,43555.67,48220.31
+MNT-2026-0255,FX-105,REPAIR,Repair check on FX-105 (SK-789),HIGH,2026-08-23,2026-08-30,2026-08-23,2026-08-30,COMPLETED,Normal wear observed; parts serviced per simulated task card.,38499.47,39793.02
+MNT-2026-0256,FX-106,OVERHAUL,Overhaul check on FX-106 (SK-773),CRITICAL,2026-05-10,2026-05-18,2026-05-10,,IN_PROGRESS,,14433.95,0.0
+MNT-2026-0257,FX-107,SCHEDULED,Scheduled check on FX-107 (HR-190E),LOW,2026-10-12,2026-10-22,2026-10-12,2026-10-22,COMPLETED,Normal wear observed; parts serviced per simulated task card.,18595.28,16567.0
+MNT-2026-0258,FX-108,PREVENTIVE,Preventive check on FX-108 (HR-175E),MEDIUM,2026-10-07,2026-10-18,2026-10-07,2026-10-18,COMPLETED,Normal wear observed; parts serviced per simulated task card.,43532.06,51618.2
+MNT-2026-0259,FX-109,CORRECTIVE,Corrective check on FX-109 (NT-400Q),HIGH,2026-11-02,2026-11-13,,,SCHEDULED,,14273.25,0.0
+MNT-2026-0260,FX-110,UNSCHEDULED,Unscheduled check on FX-110 (NT-726),CRITICAL,2026-03-15,2026-03-23,2026-03-15,2026-03-23,COMPLETED,Normal wear observed; parts serviced per simulated task card.,3996.06,4976.47
+MNT-2026-0261,FX-111,INSPECTION,Inspection check on FX-111 (SB-650),LOW,2026-12-12,2026-12-18,,,SCHEDULED,,12638.23,0.0
+MNT-2026-0262,FX-112,COMPONENT_REPLACEMENT,Component Replacement check on FX-112 (SB-350),MEDIUM,2026-12-18,2026-12-23,,,PLANNED,,7766.9,0.0
+MNT-2026-0263,FX-113,REPAIR,Repair check on FX-113 (MC-763F),HIGH,2026-05-22,2026-05-23,2026-05-22,2026-05-23,COMPLETED,Normal wear observed; parts serviced per simulated task card.,36477.83,42713.55
+MNT-2026-0264,FX-114,OVERHAUL,Overhaul check on FX-114 (MC-748F),CRITICAL,2026-11-22,2026-11-29,,,SCHEDULED,,31017.1,0.0
+MNT-2026-0265,FX-115,SCHEDULED,Scheduled check on FX-115 (VU-208),LOW,2026-02-01,2026-02-12,2026-02-01,2026-02-12,COMPLETED,Normal wear observed; parts serviced per simulated task card.,22984.93,22254.97
+MNT-2026-0266,FX-116,PREVENTIVE,Preventive check on FX-116 (AV-320N),MEDIUM,2026-08-21,2026-08-28,2026-08-21,2026-08-28,COMPLETED,Normal wear observed; parts serviced per simulated task card.,18206.44,15732.69
+MNT-2026-0267,FX-117,CORRECTIVE,Corrective check on FX-117 (AV-321X),HIGH,2026-11-07,2026-11-11,,,SCHEDULED,,33022.88,0.0
+MNT-2026-0268,FX-118,UNSCHEDULED,Unscheduled check on FX-118 (AV-350W),CRITICAL,2026-05-12,2026-05-23,2026-05-12,2026-05-23,COMPLETED,Normal wear observed; parts serviced per simulated task card.,24617.02,28653.2
+MNT-2026-0269,FX-119,INSPECTION,Inspection check on FX-119 (SK-738),LOW,2026-12-28,2027-01-03,,,SCHEDULED,,38229.36,0.0
+MNT-2026-0270,FX-120,COMPONENT_REPLACEMENT,Component Replacement check on FX-120 (SK-789),MEDIUM,2026-12-21,2026-12-30,,,PLANNED,,14067.74,0.0
+MNT-2026-0271,FX-121,REPAIR,Repair check on FX-121 (SK-773),HIGH,2026-09-17,2026-09-20,2026-09-17,,IN_PROGRESS,,33652.25,0.0
+MNT-2026-0272,FX-122,OVERHAUL,Overhaul check on FX-122 (HR-190E),CRITICAL,2026-11-01,2026-11-04,2026-11-01,2026-11-04,COMPLETED,Normal wear observed; parts serviced per simulated task card.,42675.24,51630.06
+MNT-2026-0273,FX-123,SCHEDULED,Scheduled check on FX-123 (HR-175E),LOW,2026-12-20,2026-12-22,,,PLANNED,,16761.41,0.0
+MNT-2026-0274,FX-124,PREVENTIVE,Preventive check on FX-124 (NT-400Q),MEDIUM,2026-06-25,2026-07-02,2026-06-25,2026-07-02,COMPLETED,Normal wear observed; parts serviced per simulated task card.,35718.36,35094.25
+MNT-2026-0275,FX-125,CORRECTIVE,Corrective check on FX-125 (NT-726),HIGH,2026-06-01,2026-06-11,2026-06-01,2026-06-11,COMPLETED,Normal wear observed; parts serviced per simulated task card.,14079.44,16761.37
+MNT-2026-0276,FX-126,UNSCHEDULED,Unscheduled check on FX-126 (SB-650),CRITICAL,2026-09-16,2026-09-17,2026-09-16,2026-09-17,COMPLETED,Normal wear observed; parts serviced per simulated task card.,39148.03,42414.14
+MNT-2026-0277,FX-127,INSPECTION,Inspection check on FX-127 (SB-350),LOW,2026-12-02,2026-12-04,,,SCHEDULED,,40156.86,0.0
+MNT-2026-0278,FX-128,COMPONENT_REPLACEMENT,Component Replacement check on FX-128 (MC-763F),MEDIUM,2026-10-02,2026-10-04,2026-10-02,2026-10-04,COMPLETED,Normal wear observed; parts serviced per simulated task card.,39196.4,39300.96
+MNT-2026-0279,FX-129,REPAIR,Repair check on FX-129 (MC-748F),HIGH,2026-06-20,2026-06-27,2026-06-20,2026-06-27,COMPLETED,Normal wear observed; parts serviced per simulated task card.,3567.91,4251.86
+MNT-2026-0280,FX-130,OVERHAUL,Overhaul check on FX-130 (VU-208),CRITICAL,2026-03-30,2026-04-03,2026-03-30,2026-04-03,COMPLETED,Normal wear observed; parts serviced per simulated task card.,16208.94,20178.13
+MNT-2026-0281,FX-131,SCHEDULED,Scheduled check on FX-131 (AV-320N),LOW,2026-09-10,2026-09-13,2026-09-10,2026-09-13,COMPLETED,Normal wear observed; parts serviced per simulated task card.,15057.6,17109.46
+MNT-2026-0282,FX-132,PREVENTIVE,Preventive check on FX-132 (AV-321X),MEDIUM,2026-03-01,2026-03-09,2026-03-01,2026-03-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,15769.17,19627.19
+MNT-2026-0283,FX-133,CORRECTIVE,Corrective check on FX-133 (AV-350W),HIGH,2026-06-28,2026-07-09,2026-06-28,2026-07-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,3741.0,3856.3
+MNT-2026-0284,FX-134,UNSCHEDULED,Unscheduled check on FX-134 (SK-738),CRITICAL,2026-05-06,2026-05-09,2026-05-06,2026-05-09,COMPLETED,Normal wear observed; parts serviced per simulated task card.,26441.02,24150.54
+MNT-2026-0285,FX-135,INSPECTION,Inspection check on FX-135 (SK-789),LOW,2026-03-05,2026-03-08,2026-03-05,2026-03-08,COMPLETED,Normal wear observed; parts serviced per simulated task card.,28114.21,31021.08
+MNT-2026-0286,FX-136,COMPONENT_REPLACEMENT,Component Replacement check on FX-136 (SK-773),MEDIUM,2026-08-13,2026-08-20,2026-08-13,,IN_PROGRESS,,43481.36,0.0
+MNT-2026-0287,FX-137,REPAIR,Repair check on FX-137 (HR-190E),HIGH,2026-08-03,2026-08-04,2026-08-03,2026-08-04,COMPLETED,Normal wear observed; parts serviced per simulated task card.,2852.37,2652.04
+MNT-2026-0288,FX-138,OVERHAUL,Overhaul check on FX-138 (HR-175E),CRITICAL,2026-07-29,2026-07-30,2026-07-29,2026-07-30,COMPLETED,Normal wear observed; parts serviced per simulated task card.,40269.88,46420.67
+MNT-2026-0289,FX-139,SCHEDULED,Scheduled check on FX-139 (NT-400Q),LOW,2026-10-17,2026-10-21,2026-10-17,2026-10-21,COMPLETED,Normal wear observed; parts serviced per simulated task card.,1984.73,1690.29
+MNT-2026-0290,FX-140,PREVENTIVE,Preventive check on FX-140 (NT-726),MEDIUM,2026-05-26,2026-05-30,2026-05-26,2026-05-30,COMPLETED,Normal wear observed; parts serviced per simulated task card.,31576.38,31189.25
+MNT-2026-0291,FX-141,CORRECTIVE,Corrective check on FX-141 (SB-650),HIGH,2026-03-26,2026-03-28,2026-03-26,2026-03-28,COMPLETED,Normal wear observed; parts serviced per simulated task card.,17999.51,19537.9
+MNT-2026-0292,FX-142,UNSCHEDULED,Unscheduled check on FX-142 (SB-350),CRITICAL,2026-04-14,2026-04-16,2026-04-14,2026-04-16,COMPLETED,Normal wear observed; parts serviced per simulated task card.,37284.36,36139.02
+MNT-2026-0293,FX-143,INSPECTION,Inspection check on FX-143 (MC-763F),LOW,2026-06-16,2026-06-24,2026-06-16,2026-06-24,COMPLETED,Normal wear observed; parts serviced per simulated task card.,33079.04,36008.12
+MNT-2026-0294,FX-144,COMPONENT_REPLACEMENT,Component Replacement check on FX-144 (MC-748F),MEDIUM,2026-07-10,2026-07-17,2026-07-10,2026-07-17,COMPLETED,Normal wear observed; parts serviced per simulated task card.,40093.26,50043.96
+MNT-2026-0295,FX-145,REPAIR,Repair check on FX-145 (VU-208),HIGH,2026-07-13,2026-07-21,2026-07-13,2026-07-21,COMPLETED,Normal wear observed; parts serviced per simulated task card.,16935.19,15671.32
+MNT-2026-0296,FX-146,OVERHAUL,Overhaul check on FX-146 (AV-320N),CRITICAL,2026-08-13,2026-08-14,2026-08-13,2026-08-14,COMPLETED,Normal wear observed; parts serviced per simulated task card.,11204.72,12783.1
+MNT-2026-0297,FX-147,SCHEDULED,Scheduled check on FX-147 (AV-321X),LOW,2026-03-27,2026-03-31,2026-03-27,2026-03-31,COMPLETED,Normal wear observed; parts serviced per simulated task card.,33352.56,36216.78
+MNT-2026-0298,FX-148,PREVENTIVE,Preventive check on FX-148 (AV-350W),MEDIUM,2026-04-15,2026-04-17,2026-04-15,2026-04-17,COMPLETED,Normal wear observed; parts serviced per simulated task card.,17256.71,19158.68
+MNT-2026-0299,FX-149,CORRECTIVE,Corrective check on FX-149 (SK-738),HIGH,2026-02-07,2026-02-14,2026-02-07,2026-02-14,COMPLETED,Normal wear observed; parts serviced per simulated task card.,39592.63,37704.68
+MNT-2026-0300,FX-150,UNSCHEDULED,Unscheduled check on FX-150 (SK-789),CRITICAL,2026-10-19,2026-10-29,2026-10-19,2026-10-29,COMPLETED,Normal wear observed; parts serviced per simulated task card.,3328.11,4153.06
